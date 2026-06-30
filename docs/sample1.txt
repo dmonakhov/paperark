@@ -1,0 +1,15 @@
+RECOVERY CARD  (placeholders only - not a real key)
+===================================================
+account      : vault@example.org
+master seed  : <SEED-PHRASE>            (24 BIP-39 words, by hand)
+KEYFPR       : EXAMPLE0                 (BIP-32 master fingerprint)
+PIN          : <PIN>
+2FA recovery : <RECOVERY-CODES>
+split        : ColdCard seed-XOR, 2-of-3  (A+B, B+C, A+C)
+
+paperark turns this file into a printable wall of QR codes with
+Reed-Solomon parity, so it restores from ANY K of N printed codes -
+lose a page to coffee or a tear and the rest still rebuilds it exactly.
+Every page footer carries the full restore procedure, so recovery never
+needs the paperark program: any QR reader, any C compiler, and standard
+tools (sha256sum, gunzip, 7-Zip) are enough.

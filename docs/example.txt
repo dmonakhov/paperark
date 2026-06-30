@@ -1,0 +1,64 @@
+PAPERARK EXAMPLE DOCUMENT
+=========================
+
+This is a demonstration file used to render the example backup shown in
+the README. It contains no real secrets - every value below is a fake
+placeholder.
+
+What paperark is for
+--------------------
+Small, irreplaceable data that must outlive any single device, service,
+or piece of software: encryption keys, wallet seeds, recovery codes,
+password-manager exports, the one text file you cannot afford to lose.
+You print it once and the paper is the backup.
+
+Example recovery card (placeholders only)
+-----------------------------------------
+  Account        : vault@example.org
+  Master seed    : <SEED-PHRASE>            (24 BIP-39 words, written by hand)
+  KEYFPR         : EXAMPLE0                 (BIP-32 master fingerprint)
+  PIN            : <PIN>
+  2FA recovery   : <RECOVERY-CODES>
+  Notes          : split with ColdCard seed-XOR, 2-of-3 (A+B, B+C, A+C)
+
+Why paper
+---------
+Paper does not rot on a 10-year timescale, does not need power, does not
+depend on a vendor staying in business, and cannot be wiped remotely. A
+backup you can read with your eyes and re-key by hand is a backup that
+survives the failure of everything electronic around it.
+
+The recovery contract
+----------------------
+paperark prints, on the backup itself, everything needed to read it back
+without paperark ever existing: the line format, a short C reference
+decoder, and a plain-shell restore command. Any QR reader of the era, any
+C compiler, and standard tools (sha256sum, gunzip, 7-Zip) are enough.
+
+Redundancy
+----------
+Codes carry systematic Reed-Solomon parity across the whole document, so
+the file restores from ANY K of N printed codes. The loss budget is
+stated in plain words on every sheet - lose a page to coffee, a tear, or
+a jammed printer and the rest still rebuilds the file exactly.
+
+Lorem ipsum filler to fill a full page of codes for the screenshot:
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen
+liquor jugs. How vexingly quick daft zebras jump! Sphinx of black quartz,
+judge my vow. The five boxing wizards jump quickly. Jackdaws love my big
+sphinx of quartz. Waltz, bad nymph, for quick jigs vex. Bright vixens
+jump; dozy fowl quack. Quick zephyrs blow, vexing daft Jim.
+
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen
+liquor jugs. How vexingly quick daft zebras jump! Sphinx of black quartz,
+judge my vow. The five boxing wizards jump quickly. Jackdaws love my big
+sphinx of quartz. Waltz, bad nymph, for quick jigs vex. Bright vixens
+jump; dozy fowl quack. Quick zephyrs blow, vexing daft Jim.
+
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen
+liquor jugs. How vexingly quick daft zebras jump! Sphinx of black quartz,
+judge my vow. The five boxing wizards jump quickly. Jackdaws love my big
+sphinx of quartz. Waltz, bad nymph, for quick jigs vex. Bright vixens
+jump; dozy fowl quack. Quick zephyrs blow, vexing daft Jim.
+
+End of example document.
